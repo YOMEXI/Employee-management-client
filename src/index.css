@@ -1,0 +1,51 @@
+* {
+  border: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colors */
+  --white: #ffffff;
+  --text-primary: #1a1a1a;
+  --primary-color: #2563eb;
+  --primary-color-dark: #1d4ed8;
+  --border-color: #e5e5e5;
+  --header-background: #ffffff;
+
+  /* Spacing */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 0.75rem;
+  --spacing-lg: 1rem;
+  --spacing-xl: 1.5rem;
+  --spacing-2xl: 2rem;
+
+  /* Typography */
+  --font-size-base: 0.938rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Layout */
+  --container-max-width: 1400px;
+
+  /* Borders & Radius */
+  --border-radius-md: 6px;
+
+  /* Transitions */
+  --transition-fast: 0.2s;
+  --transition-slow: 0.3s;
+
+  /* Z-index */
+  --header-z-index: 1000;
+  --mobile-menu-z-index: 2000;
+
+  --border-radius-lg: 8px;
+  --font-size-sm: 0.875rem;
+  --spacing-xs: 0.25rem;
+  --line-height-normal: 1.5;
+  --hover-bg: #f8fafc;
+  --primary-bg-light: #eff6ff;
+  --text-secondary: #666666;
+}
